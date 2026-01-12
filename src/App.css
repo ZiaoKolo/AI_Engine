@@ -1,0 +1,16 @@
+@import "tailwindcss";
+.btn-expo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;            /* équivaut à gap-2 */
+  padding: 0.5rem 1rem;   /* py-2 px-4 */
+  border: 1px solid #D1D5DB; /* border-gray-300 */
+  border-radius: 0.5rem;  /* rounded-lg */
+  background-color: white;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.btn-expo:hover {
+  background-color: #F9FAFB; /* hover:bg-gray-50 */
+}
